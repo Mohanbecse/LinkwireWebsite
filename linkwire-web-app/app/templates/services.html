@@ -1,0 +1,81 @@
+{% extends "base.html" %}
+
+{% block title %}Our Services - Linkwire{% endblock %}
+
+{% block content %}
+<section class="py-5">
+    <div class="container">
+        <div class="row text-center mb-5">
+            <div class="col">
+                <h1 class="display-4">Our Services</h1>
+                <p class="lead">Comprehensive communication solutions tailored for your business needs</p>
+            </div>
+        </div>
+
+        <!-- Live Chat Service -->
+        <div class="row align-items-center mb-5">
+            <div class="col-lg-6">
+                <h2 class="mb-4">Live Chat Support</h2>
+                <p class="mb-4">Provide instant customer support with our integrated live chat system. Engage with your customers in real-time, resolve issues quickly, and improve customer satisfaction.</p>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Real-time messaging</li>
+                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Multi-agent support</li>
+                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Chat history and analytics</li>
+                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Customizable chat widgets</li>
+                </ul>
+            </div>
+            <div class="col-lg-6">
+                <img src="https://via.placeholder.com/600x400/17a2b8/ffffff?text=Live+Chat" alt="Live Chat" class="img-fluid rounded">
+            </div>
+        </div>
+
+        <!-- WhatsApp Integration -->
+        <div class="row align-items-center mb-5">
+            <div class="col-lg-6 order-lg-2">
+                <h2 class="mb-4">WhatsApp Business Integration</h2>
+                <p class="mb-4">Connect with your customers on the world's most popular messaging platform. Send automated messages, receive inquiries, and provide support through WhatsApp.</p>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Automated responses</li>
+                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Business profile setup</li>
+                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Message templates</li>
+                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Analytics and reporting</li>
+                </ul>
+            </div>
+            <div class="col-lg-6 order-lg-1">
+                <img src="https://via.placeholder.com/600x400/28a745/ffffff?text=WhatsApp" alt="WhatsApp Integration" class="img-fluid rounded">
+            </div>
+        </div>
+
+        <!-- Global Connectivity -->
+        <div class="row align-items-center mb-5">
+            <div class="col-lg-6">
+                <h2 class="mb-4">Global Connectivity Solutions</h2>
+                <p class="mb-4">Reach customers worldwide with our robust global infrastructure. Ensure reliable communication across different regions and time zones.</p>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Multi-language support</li>
+                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Global data centers</li>
+                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>24/7 monitoring</li>
+                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Scalable infrastructure</li>
+                </ul>
+            </div>
+            <div class="col-lg-6">
+                <img src="https://via.placeholder.com/600x400/6f42c1/ffffff?text=Global" alt="Global Connectivity" class="img-fluid rounded">
+            </div>
+        </div>
+
+        <!-- CTA Section -->
+        <div class="row text-center">
+            <div class="col">
+                <div class="bg-light p-5 rounded">
+                    <h2 class="mb-4">Ready to Transform Your Communication?</h2>
+                    <p class="lead mb-4">Get started with our comprehensive communication solutions today.</p>
+                    <a href="{{ url_for('contact') }}" class="btn btn-primary btn-lg me-3">Get Started</a>
+                    <a href="https://wa.me/1234567890" class="btn btn-success btn-lg" target="_blank">
+                        <i class="fas fa-comment-dots me-2"></i>Contact via WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

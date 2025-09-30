@@ -1,0 +1,125 @@
+{% extends "base.html" %}
+
+{% block title %}Contact Us - Linkwire{% endblock %}
+
+{% block content %}
+<section class="py-5">
+    <div class="container">
+        <div class="row text-center mb-5">
+            <div class="col">
+                <h1 class="display-4">Contact Us</h1>
+                <p class="lead">Get in touch with our team. We're here to help you connect better.</p>
+            </div>
+        </div>
+
+        <div class="row g-5">
+            <!-- Contact Form -->
+            <div class="col-lg-8">
+                <div class="card border-0 shadow-sm">
+                    <div class="card-body p-5">
+                        <h2 class="card-title mb-4">Send us a Message</h2>
+                        <form>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="firstName" class="form-label">First Name</label>
+                                    <input type="text" class="form-control" id="firstName" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="lastName" class="form-label">Last Name</label>
+                                    <input type="text" class="form-control" id="lastName" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="email" class="form-label">Email</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="phone" class="form-label">Phone</label>
+                                    <input type="tel" class="form-control" id="phone">
+                                </div>
+                                <div class="col-12">
+                                    <label for="subject" class="form-label">Subject</label>
+                                    <input type="text" class="form-control" id="subject" required>
+                                </div>
+                                <div class="col-12">
+                                    <label for="message" class="form-label">Message</label>
+                                    <textarea class="form-control" id="message" rows="5" required></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-primary btn-lg">Send Message</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="col-lg-4">
+                <div class="mb-4">
+                    <h3 class="mb-4">Get in Touch</h3>
+                    <div class="d-flex align-items-center mb-3">
+                        <i class="fas fa-envelope fa-lg text-primary me-3"></i>
+                        <div>
+                            <strong>Email</strong><br>
+                            <a href="mailto:info@linkwire.com">info@linkwire.com</a>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center mb-3">
+                        <i class="fas fa-phone fa-lg text-primary me-3"></i>
+                        <div>
+                            <strong>Phone</strong><br>
+                            <a href="tel:+1234567890">+1 (234) 567-890</a>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center mb-3">
+                        <i class="fas fa-map-marker-alt fa-lg text-primary me-3"></i>
+                        <div>
+                            <strong>Address</strong><br>
+                            123 Business Street<br>
+                            Tech City, TC 12345
+                        </div>
+                    </div>
+                </div>
+
+                <!-- WhatsApp Contact -->
+                <div class="card border-0 shadow-sm bg-success text-white">
+                    <div class="card-body text-center p-4">
+                        <div class="whatsapp-icon mb-3" style="font-size: 3rem; color: #25D366;">
+                            <i class="fas fa-comment-dots"></i>
+                        </div>
+                        <h5 class="card-title">Chat with us on WhatsApp</h5>
+                        <p class="card-text">Get instant responses to your queries</p>
+                        <a href="https://wa.me/1234567890" class="btn btn-light btn-lg" target="_blank">
+                            <i class="fas fa-comment-dots me-2"></i>Start Chat
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Live Chat Widget Trigger -->
+                <div class="mt-4 text-center">
+                    <button id="liveChatBtn" class="btn btn-outline-primary btn-lg w-100">
+                        <i class="fas fa-comments me-2"></i>Live Chat Support
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Live Chat Widget -->
+<div id="chatWidget" class="chat-widget">
+    <div class="chat-header">
+        <span>Live Chat Support</span>
+        <button id="closeChat" class="btn-close btn-close-white"></button>
+    </div>
+    <div class="chat-messages" id="chatMessages">
+        <div class="message bot-message">
+            <div class="message-content">Hello! How can we help you today?</div>
+        </div>
+    </div>
+    <div class="chat-input">
+        <input type="text" id="chatInput" placeholder="Type your message..." class="form-control">
+        <button id="sendMessage" class="btn btn-primary">Send</button>
+    </div>
+</div>
+{% endblock %}
