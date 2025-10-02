@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Linkwire</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/scripts.js" defer></script>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" style="background: linear-gradient(135deg, rgba(0, 123, 191, 0.95) 0%, rgba(40, 167, 69, 0.95) 100%); backdrop-filter: blur(10px); box-shadow: 0 2px 20px rgba(0,0,0,0.1); border-bottom: 1px solid rgba(255,255,255,0.1);">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html" style="font-weight: 700; font-size: 1.5rem; text-shadow: 0 2px 4px rgba(0,0,0,0.3);">
+                <img src="./assets/logo.png" alt="Linkwire Logo" style="height: 40px; width: auto; margin-right: 0.5rem;" class="rounded-circle">
+                Linkwire
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation" style="background: rgba(255,255,255,0.1);">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item mx-1">
+                        <a class="nav-link position-relative" href="index.html" style="font-weight: 500; padding: 0.75rem 1rem; transition: all 0.3s ease; border-radius: 8px;">
+                            <i class="fas fa-home me-1"></i>Home
+                            <span class="nav-indicator" style="position: absolute; bottom: 0; left: 50%; width: 0; height: 2px; background: #FFD700; transition: all 0.3s ease; transform: translateX(-50%);"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item mx-1">
+                        <a class="nav-link position-relative" href="about.html" style="font-weight: 500; padding: 0.75rem 1rem; transition: all 0.3s ease; border-radius: 8px;">
+                            <i class="fas fa-info-circle me-1"></i>About
+                            <span class="nav-indicator" style="position: absolute; bottom: 0; left: 50%; width: 0; height: 2px; background: #FFD700; transition: all 0.3s ease; transform: translateX(-50%);"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item mx-1">
+                        <a class="nav-link position-relative" href="services.html" style="font-weight: 500; padding: 0.75rem 1rem; transition: all 0.3s ease; border-radius: 8px;">
+                            <i class="fas fa-cogs me-1"></i>Services
+                            <span class="nav-indicator" style="position: absolute; bottom: 0; left: 50%; width: 0; height: 2px; background: #FFD700; transition: all 0.3s ease; transform: translateX(-50%);"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item mx-1">
+                        <a class="nav-link position-relative" href="products.html" style="font-weight: 500; padding: 0.75rem 1rem; transition: all 0.3s ease; border-radius: 8px;">
+                            <i class="fas fa-box-open me-1"></i>Products
+                            <span class="nav-indicator" style="position: absolute; bottom: 0; left: 50%; width: 0; height: 2px; background: #FFD700; transition: all 0.3s ease; transform: translateX(-50%);"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item mx-1">
+                        <a class="nav-link position-relative" href="clients.html" style="font-weight: 500; padding: 0.75rem 1rem; transition: all 0.3s ease; border-radius: 8px;">
+                            <i class="fas fa-users me-1"></i>Clients
+                            <span class="nav-indicator" style="position: absolute; bottom: 0; left: 50%; width: 0; height: 2px; background: #FFD700; transition: all 0.3s ease; transform: translateX(-50%);"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item mx-1">
+                        <a class="nav-link position-relative" href="team.html" style="font-weight: 500; padding: 0.75rem 1rem; transition: all 0.3s ease; border-radius: 8px;">
+                            <i class="fas fa-user-friends me-1"></i>Team
+                            <span class="nav-indicator" style="position: absolute; bottom: 0; left: 50%; width: 0; height: 2px; background: #FFD700; transition: all 0.3s ease; transform: translateX(-50%);"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item mx-1">
+                        <a class="nav-link position-relative active" href="contact.html" style="font-weight: 500; padding: 0.75rem 1rem; transition: all 0.3s ease; border-radius: 8px;">
+                            <i class="fas fa-envelope me-1"></i>Contact
+                            <span class="nav-indicator" style="position: absolute; bottom: 0; left: 50%; width: 100%; height: 2px; background: #FFD700; transition: all 0.3s ease; transform: translateX(-50%);"></span>
+                        </a>
+                    </li>
+                </ul>
+                <div class="d-flex ms-3">
+                    <a href="https://wa.me/+8801780567803" class="btn btn-success btn-sm me-2" target="_blank" style="border-radius: 20px; font-weight: 500;">
+                        <i class="fas fa-comment-dots me-1"></i>WhatsApp
+                    </a>
+                    <button id="navbarChatBtn" class="btn btn-outline-light btn-sm" style="border-radius: 20px; font-weight: 500;">
+                        <i class="fas fa-comments me-1"></i>Live Chat
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Spacer for fixed navbar -->
+    <div style="height: 80px;"></div>
+
+    <div class="content">
+<section class="py-5">
+    <div class="container">
+        <div class="row text-center mb-5">
+            <div class="col">
+                <h1 class="display-4">Contact Us</h1>
+                <p class="lead">Get in touch with our team. We're here to help you connect better.</p>
+            </div>
+        </div>
+
+        <div class="row g-5">
+            <!-- Contact Form -->
+            <div class="col-lg-8">
+                <div class="card border-0 shadow-sm">
+                    <div class="card-body p-5">
+                        <h2 class="card-title mb-4">Send us a Message</h2>
+                        <form>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="firstName" class="form-label">First Name</label>
+                                    <input type="text" class="form-control" id="firstName" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="lastName" class="form-label">Last Name</label>
+                                    <input type="text" class="form-control" id="lastName" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="email" class="form-label">Email</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="phone" class="form-label">Phone</label>
+                                    <input type="tel" class="form-control" id="phone">
+                                </div>
+                                <div class="col-12">
+                                    <label for="subject" class="form-label">Subject</label>
+                                    <input type="text" class="form-control" id="subject" required>
+                                </div>
+                                <div class="col-12">
+                                    <label for="message" class="form-label">Message</label>
+                                    <textarea class="form-control" id="message" rows="5" required></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-primary btn-lg">Send Message</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="col-lg-4">
+                <div class="mb-4">
+                    <h3 class="mb-4">Get in Touch</h3>
+                    <div class="d-flex align-items-center mb-3">
+                        <i class="fas fa-envelope fa-lg text-primary me-3"></i>
+                        <div>
+                            <strong>Email</strong><br>
+                            <a href="mailto:info@linkwire.com">dobir.linkwire@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center mb-3">
+                        <i class="fas fa-phone fa-lg text-primary me-3"></i>
+                        <div>
+                            <strong>Phone</strong><br>
+                            <a href="tel:+8801780567803">+88 01780567803</a>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center mb-3">
+                        <i class="fas fa-map-marker-alt fa-lg text-primary me-3"></i>
+                        <div>
+                            <strong>Bangladesh Address</strong><br>
+                            Pirjabad, Upasohor<br>
+                            Kotoali, Rangpur, Bangladesh
+                        </div>
+                    </div>
+
+                    <div class="d-flex align-items-center mb-3">
+                        <i class="fas fa-map-marker-alt fa-lg text-primary me-3"></i>
+                        <div>
+                            <strong>Indian Address</strong><br>
+                            10B, Varathan Street, Gnanamoorthy Nagar<br>
+                            Ambattur, Chennai - 600053, Tamil Nadu, India
+                        </div>
+                    </div>
+                </div>
+
+                <!-- WhatsApp Contact -->
+                <div class="card border-0 shadow-sm bg-success text-white">
+                    <div class="card-body text-center p-4">
+                        <div class="whatsapp-icon mb-3" style="font-size: 3rem; color: #25D366;">
+                            <i class="fas fa-comment-dots"></i>
+                        </div>
+                        <h5 class="card-title">Chat with us on WhatsApp</h5>
+                        <p class="card-text">Get instant responses to your queries</p>
+                        <a href="https://wa.me/+8801780567803" class="btn btn-light btn-lg" target="_blank">
+                            <i class="fas fa-comment-dots me-2"></i>Start Chat
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Live Chat Widget Trigger -->
+                <div class="mt-4 text-center">
+                    <button id="liveChatBtn" class="btn btn-outline-primary btn-lg w-100">
+                        <i class="fas fa-comments me-2"></i>Live Chat Support
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Live Chat Widget -->
+<div id="chatWidget" class="chat-widget">
+    <div class="chat-header">
+        <span>Live Chat Support</span>
+        <button id="closeChat" class="btn-close btn-close-white"></button>
+    </div>
+    <div class="chat-messages" id="chatMessages">
+        <div class="message bot-message">
+            <div class="message-content">Hello! How can we help you today?</div>
+        </div>
+    </div>
+    <div class="chat-input">
+        <input type="text" id="chatInput" placeholder="Type your message..." class="form-control">
+        <button id="sendMessage" class="btn btn-primary">Send</button>
+    </div>
+</div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col text-center">
+                    <p>Contact us: dobir.linkwire@gmail.com</p>
+                    <p>&copy; 2025 Linkwire. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

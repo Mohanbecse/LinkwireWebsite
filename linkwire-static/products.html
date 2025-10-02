@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products - Linkwire</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/scripts.js" defer></script>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top"
+        style="background: linear-gradient(135deg, rgba(0, 123, 191, 0.95) 0%, rgba(40, 167, 69, 0.95) 100%); backdrop-filter: blur(10px); box-shadow: 0 2px 20px rgba(0,0,0,0.1); border-bottom: 1px solid rgba(255,255,255,0.1);">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html"
+                style="font-weight: 700; font-size: 1.5rem; text-shadow: 0 2px 4px rgba(0,0,0,0.3);">
+                <img src="./assets/logo.png" alt="Linkwire Logo" style="height: 40px; width: auto; margin-right: 0.5rem;" class="rounded-circle">
+                Linkwire
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"
+                style="background: rgba(255,255,255,0.1);">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item mx-1">
+                        <a class="nav-link position-relative" href="index.html"
+                            style="font-weight: 500; padding: 0.75rem 1rem; transition: all 0.3s ease; border-radius: 8px;">
+                            <i class="fas fa-home me-1"></i>Home
+                            <span class="nav-indicator"
+                                style="position: absolute; bottom: 0; left: 50%; width: 0; height: 2px; background: #FFD700; transition: all 0.3s ease; transform: translateX(-50%);"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item mx-1">
+                        <a class="nav-link position-relative" href="about.html"
+                            style="font-weight: 500; padding: 0.75rem 1rem; transition: all 0.3s ease; border-radius: 8px;">
+                            <i class="fas fa-info-circle me-1"></i>About
+                            <span class="nav-indicator"
+                                style="position: absolute; bottom: 0; left: 50%; width: 0; height: 2px; background: #FFD700; transition: all 0.3s ease; transform: translateX(-50%);"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item mx-1">
+                        <a class="nav-link position-relative" href="services.html"
+                            style="font-weight: 500; padding: 0.75rem 1rem; transition: all 0.3s ease; border-radius: 8px;">
+                            <i class="fas fa-cogs me-1"></i>Services
+                            <span class="nav-indicator"
+                                style="position: absolute; bottom: 0; left: 50%; width: 0; height: 2px; background: #FFD700; transition: all 0.3s ease; transform: translateX(-50%);"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item mx-1">
+                        <a class="nav-link position-relative active" href="products.html"
+                            style="font-weight: 500; padding: 0.75rem 1rem; transition: all 0.3s ease; border-radius: 8px;">
+                            <i class="fas fa-box-open me-1"></i>Products
+                            <span class="nav-indicator"
+                                style="position: absolute; bottom: 0; left: 50%; width: 100%; height: 2px; background: #FFD700; transition: all 0.3s ease; transform: translateX(-50%);"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item mx-1">
+                        <a class="nav-link position-relative" href="clients.html"
+                            style="font-weight: 500; padding: 0.75rem 1rem; transition: all 0.3s ease; border-radius: 8px;">
+                            <i class="fas fa-users me-1"></i>Clients
+                            <span class="nav-indicator"
+                                style="position: absolute; bottom: 0; left: 50%; width: 0; height: 2px; background: #FFD700; transition: all 0.3s ease; transform: translateX(-50%);"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item mx-1">
+                        <a class="nav-link position-relative" href="team.html"
+                            style="font-weight: 500; padding: 0.75rem 1rem; transition: all 0.3s ease; border-radius: 8px;">
+                            <i class="fas fa-user-friends me-1"></i>Team
+                            <span class="nav-indicator"
+                                style="position: absolute; bottom: 0; left: 50%; width: 0; height: 2px; background: #FFD700; transition: all 0.3s ease; transform: translateX(-50%);"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item mx-1">
+                        <a class="nav-link position-relative" href="contact.html"
+                            style="font-weight: 500; padding: 0.75rem 1rem; transition: all 0.3s ease; border-radius: 8px;">
+                            <i class="fas fa-envelope me-1"></i>Contact
+                            <span class="nav-indicator"
+                                style="position: absolute; bottom: 0; left: 50%; width: 0; height: 2px; background: #FFD700; transition: all 0.3s ease; transform: translateX(-50%);"></span>
+                        </a>
+                    </li>
+                </ul>
+                <div class="d-flex ms-3">
+                    <a href="https://wa.me/+8801780567803" class="btn btn-success btn-sm me-2" target="_blank"
+                        style="border-radius: 20px; font-weight: 500;">
+                        <i class="fas fa-comment-dots me-1"></i>WhatsApp
+                    </a>
+                    <button id="navbarChatBtn" class="btn btn-outline-light btn-sm"
+                        style="border-radius: 20px; font-weight: 500;">
+                        <i class="fas fa-comments me-1"></i>Live Chat
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Spacer for fixed navbar -->
+    <div style="height: 80px;"></div>
+
+    <div class="content">
+        <section class="py-5">
+            <div class="container">
+                <div class="row text-center mb-5">
+                    <div class="col">
+                        <h1 class="display-4">Eyecare Management Software</h1>
+                        <p class="lead">Comprehensive software solutions designed specifically for eye hospitals and
+                            clinics</p>
+                    </div>
+                </div>
+
+                <!-- Module Overview -->
+                <div class="row">
+                    <div class="col">
+                        <div class="card border-0 shadow">
+                            <div class="card-body p-5">
+                                <h2 class="text-center mb-4">Complete Eyecare Software Modules</h2>
+                                <div class="row g-4">
+                                    <div class="col-md-3 col-sm-6">
+                                        <div class="text-center">
+                                            <i class="fas fa-user-plus fa-2x text-primary mb-2"></i>
+                                            <h6>Registration</h6>
+                                            <small class="text-muted">Patient onboarding</small>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-3 col-sm-6">
+                                        <div class="text-center">
+                                            <i class="fas fa-stethoscope fa-2x text-success mb-2"></i>
+                                            <h6>Evaluation</h6>
+                                            <small class="text-muted">Eye examination</small>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-3 col-sm-6">
+                                        <div class="text-center">
+                                            <i class="fas fa-user-md fa-2x text-info mb-2"></i>
+                                            <h6>Consultation</h6>
+                                            <small class="text-muted">Doctor visits</small>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-3 col-sm-6">
+                                        <div class="text-center">
+                                            <i class="fas fa-comments fa-2x text-warning mb-2"></i>
+                                            <h6>Counselling</h6>
+                                            <small class="text-muted">Patient education</small>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-3 col-sm-6">
+                                        <div class="text-center">
+                                            <i class="fas fa-bed fa-2x text-danger mb-2"></i>
+                                            <h6>Ward</h6>
+                                            <small class="text-muted">Inpatient care</small>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-3 col-sm-6">
+                                        <div class="text-center">
+                                            <i class="fas fa-syringe fa-2x text-secondary mb-2"></i>
+                                            <h6>Operation</h6>
+                                            <small class="text-muted">Surgical procedures</small>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-3 col-sm-6">
+                                        <div class="text-center">
+                                            <i class="fas fa-flask fa-2x text-dark mb-2"></i>
+                                            <h6>Lab</h6>
+                                            <small class="text-muted">Pathology & tests</small>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-3 col-sm-6">
+                                        <div class="text-center">
+                                            <i class="fas fa-chart-line fa-2x text-success mb-2"></i>
+                                            <h6>Reports</h6>
+                                            <small class="text-muted">Admin analytics</small>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-3 col-sm-6">
+                                        <div class="text-center">
+                                            <i class="fas fa-dollar-sign fa-2x text-info mb-2"></i>
+                                            <h6>Finance</h6>
+                                            <small class="text-muted">Billing & payments</small>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-3 col-sm-6">
+                                        <div class="text-center">
+                                            <i class="fas fa-boxes fa-2x text-warning mb-2"></i>
+                                            <h6>Inventory</h6>
+                                            <small class="text-muted">Stock management</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card border-0 shadow">
+                    <div class="card-body p-5">
+                        <!-- Patient Registration Module -->
+                        <div class="row align-items-center m-5">
+                            <div class="col-lg-6">
+                                <h2 class="mb-4">Patient Registration</h2>
+                                <p class="mb-4">Complete patient registration system with comprehensive demographic and
+                                    medical
+                                    history capture. Streamline the admission process and ensure accurate patient data
+                                    management.</p>
+                                <ul class="list-unstyled">
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Patient demographic
+                                        management</li>
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Medical history and
+                                        family
+                                        history</li>
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Insurance and billing
+                                        information</li>
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Photo and document
+                                        attachment
+                                    </li>
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Unique patient ID
+                                        generation
+                                    </li>
+                                </ul>
+                                <a href="contact.html" class="btn btn-primary">Learn More</a>
+                            </div>
+                            <div class="col-lg-6">
+                                <img src="assets/patientReg.jpg" alt="Patient Registration"
+                                    class="img-fluid rounded shadow">
+                            </div>
+                        </div>
+
+                        <!-- Evaluation & Consultation Module -->
+                        <div class="row align-items-center mb-5">
+                            <div class="col-lg-6 order-lg-2">
+                                <h2 class="mb-4">Evaluation & Consultation</h2>
+                                <p class="mb-4">Advanced evaluation tools and consultation management system. Capture
+                                    detailed
+                                    eye examination data, visual acuity, and comprehensive consultation notes.</p>
+                                <ul class="list-unstyled">
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Visual acuity testing
+                                    </li>
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Intraocular pressure
+                                        measurement</li>
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Refraction and
+                                        prescription
+                                        management</li>
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Comprehensive
+                                        consultation
+                                        notes</li>
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Treatment planning
+                                        and
+                                        scheduling</li>
+                                </ul>
+                                <a href="contact.html" class="btn btn-primary">Explore Features</a>
+                            </div>
+                            <div class="col-lg-6 order-lg-1">
+                                <img src="assets/evaluationCons.webp" alt="Eye Examination"
+                                    class="img-fluid rounded shadow">
+                            </div>
+                        </div>
+
+                        <!-- Counselling Module -->
+                        <div class="row align-items-center mb-5">
+                            <div class="col-lg-6">
+                                <h2 class="mb-4">Counselling & Patient Education</h2>
+                                <p class="mb-4">Patient counselling and education management system. Track counselling
+                                    sessions,
+                                    provide educational materials, and manage patient follow-ups.</p>
+                                <ul class="list-unstyled">
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Counselling session
+                                        management</li>
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Patient education
+                                        materials
+                                    </li>
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Risk assessment and
+                                        counselling</li>
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Follow-up appointment
+                                        scheduling</li>
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Counselling report
+                                        generation
+                                    </li>
+                                </ul>
+                                <a href="contact.html" class="btn btn-primary">View Details</a>
+                            </div>
+                            <div class="col-lg-6">
+                                <img src="assets/counseling.webp" alt="Patient Counselling"
+                                    class="img-fluid rounded shadow">
+                            </div>
+                        </div>
+
+                        <!-- Ward Management -->
+                        <div class="row align-items-center mb-5">
+                            <div class="col-lg-6 order-lg-2">
+                                <h2 class="mb-4">Ward Management</h2>
+                                <p class="mb-4">Complete ward management system for inpatient care. Track bed occupancy,
+                                    patient
+                                    monitoring, medication administration, and discharge planning.</p>
+                                <ul class="list-unstyled">
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Bed management and
+                                        allocation
+                                    </li>
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Patient monitoring
+                                        and vital
+                                        signs</li>
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Medication
+                                        administration
+                                        tracking</li>
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Nursing care
+                                        documentation
+                                    </li>
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Discharge planning
+                                        and
+                                        summary</li>
+                                </ul>
+                                <a href="contact.html" class="btn btn-primary">Learn More</a>
+                            </div>
+                            <div class="col-lg-6 order-lg-1">
+                                <img src="assets/ward.jpg" alt="Hospital Ward" class="img-fluid rounded shadow">
+                            </div>
+                        </div>
+
+                        <!-- Operation Theatre -->
+                        <div class="row align-items-center mb-5">
+                            <div class="col-lg-6">
+                                <h2 class="mb-4">Operation Theatre Management</h2>
+                                <p class="mb-4">Comprehensive OT management system for surgical procedures. Schedule
+                                    surgeries,
+                                    manage resources, track procedures, and maintain surgical records.</p>
+                                <ul class="list-unstyled">
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Surgery scheduling
+                                        and
+                                        planning</li>
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Pre-operative and
+                                        post-operative care</li>
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Anesthesia and
+                                        medication
+                                        tracking</li>
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Surgical team
+                                        management</li>
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Surgical outcome
+                                        documentation</li>
+                                </ul>
+                                <a href="contact.html" class="btn btn-primary">Explore OT Module</a>
+                            </div>
+                            <div class="col-lg-6">
+                                <img src="assets/oper.jpg" alt="Operation Theatre" class="img-fluid rounded shadow">
+                            </div>
+                        </div>
+
+                        <!-- Lab & Investigation -->
+                        <div class="row align-items-center mb-5">
+                            <div class="col-lg-6 order-lg-2">
+                                <h2 class="mb-4">Lab & Investigation Management</h2>
+                                <p class="mb-4">Integrated laboratory and investigation management. Handle pathology
+                                    tests,
+                                    imaging studies, and diagnostic procedures with comprehensive reporting.</p>
+                                <ul class="list-unstyled">
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Test order and result
+                                        management</li>
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Imaging and modality
+                                        integration</li>
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Pathology and
+                                        microbiology
+                                    </li>
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Quality control and
+                                        calibration</li>
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Automated report
+                                        generation
+                                    </li>
+                                </ul>
+                                <a href="contact.html" class="btn btn-primary">View Lab Features</a>
+                            </div>
+                            <div class="col-lg-6 order-lg-1">
+                                <img src="assets/lab.jpg" alt="Medical Laboratory" class="img-fluid rounded shadow">
+                            </div>
+                        </div>
+
+                        <!-- Admin Reports & Analytics -->
+                        <div class="row align-items-center mb-5">
+                            <div class="col-lg-6">
+                                <h2 class="mb-4">Admin Reports & Analytics</h2>
+                                <p class="mb-4">Powerful reporting and analytics dashboard for administrators. Generate
+                                    comprehensive reports on patient care, operational efficiency, and financial
+                                    performance.
+                                </p>
+                                <ul class="list-unstyled">
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Patient statistics
+                                        and
+                                        demographics</li>
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Revenue and financial
+                                        reports
+                                    </li>
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Clinical outcome
+                                        analytics
+                                    </li>
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Operational
+                                        efficiency
+                                        metrics</li>
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Custom report builder
+                                    </li>
+                                </ul>
+                                <a href="contact.html" class="btn btn-primary">See Reports Demo</a>
+                            </div>
+                            <div class="col-lg-6">
+                                <img src="assets/reports.jpg" alt="Analytics Dashboard"
+                                    class="img-fluid rounded shadow">
+                            </div>
+                        </div>
+
+                        <!-- Finance Management -->
+                        <div class="row align-items-center mb-5">
+                            <div class="col-lg-6 order-lg-2">
+                                <h2 class="mb-4">Finance & Billing Management</h2>
+                                <p class="mb-4">Comprehensive financial management system for eye hospitals. Handle
+                                    billing,
+                                    insurance claims, payments, and financial reporting with integrated accounting
+                                    features.</p>
+                                <ul class="list-unstyled">
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Automated billing and
+                                        invoicing</li>
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Insurance claims
+                                        processing
+                                    </li>
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Payment tracking and
+                                        reconciliation</li>
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Financial reporting
+                                        and
+                                        analytics</li>
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Multi-currency
+                                        support</li>
+                                </ul>
+                                <a href="contact.html" class="btn btn-primary">Explore Finance Module</a>
+                            </div>
+                            <div class="col-lg-6 order-lg-1">
+                                <img src="assets/finance.jpg" alt="Financial Management"
+                                    class="img-fluid rounded shadow">
+                            </div>
+                        </div>
+
+                        <!-- Inventory Management -->
+                        <div class="row align-items-center mb-5">
+                            <div class="col-lg-6">
+                                <h2 class="mb-4">Inventory & Asset Management</h2>
+                                <p class="mb-4">Complete inventory control system for medical supplies, equipment, and
+                                    assets.
+                                    Track stock levels, manage procurement, and ensure optimal inventory turnover.</p>
+                                <ul class="list-unstyled">
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Real-time inventory
+                                        tracking
+                                    </li>
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Automated reorder
+                                        alerts</li>
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Supplier management
+                                    </li>
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Asset lifecycle
+                                        management
+                                    </li>
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>Barcode and RFID
+                                        integration
+                                    </li>
+                                </ul>
+                                <a href="contact.html" class="btn btn-primary">View Inventory Features</a>
+                            </div>
+                            <div class="col-lg-6">
+                                <img src="assets/inventory.webp" alt="Medical Inventory"
+                                    class="img-fluid rounded shadow">
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col text-center">
+                    <p>Contact us: dobir.linkwire@gmail.com</p>
+                    <p>&copy; 2025 Linkwire. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
