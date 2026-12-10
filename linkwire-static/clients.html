@@ -8,8 +8,18 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
-    <link rel="stylesheet" href="css/styles.css">
-    <script src="js/scripts.js" defer></script>
+
+    <!-- Cache-busting for local files -->
+    <link rel="stylesheet" href="css/styles.css?v=1.0.1">
+    <script src="js/scripts.js?v=1.0.1" defer></script>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/logo.png">
+
+    <!-- Cache control meta tags -->
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
 </head>
 <body>
     <nav class="navbar navbar-expand-lg navbar-dark fixed-top" style="background: linear-gradient(135deg, rgba(0, 123, 191, 0.95) 0%, rgba(40, 167, 69, 0.95) 100%); backdrop-filter: blur(10px); box-shadow: 0 2px 20px rgba(0,0,0,0.1); border-bottom: 1px solid rgba(255,255,255,0.1);">
@@ -139,10 +149,12 @@
             <div class="col-lg-4 col-md-6">
                 <div class="card border-0 shadow h-100">
                     <div class="card-body text-center p-4">
-                        <img src="https://via.placeholder.com/150x80/007bff/ffffff?text=TechCorp" alt="TechCorp Solutions" class="img-fluid mb-3">
-                        <h5 class="card-title">TechCorp Solutions</h5>
-                        <p class="text-muted small mb-3">Enterprise Software Company</p>
-                        <p class="card-text">"Linkwire transformed our customer support with their integrated chat and WhatsApp solutions. Response times improved by 300%."</p>
+                        <div class="client-slideshow mb-3" style="height: 200px; overflow: hidden; border-radius: 8px; position: relative;" data-images='["assets/infity.jpg", "assets/infity1.jpg"]'>
+                            <img src="assets/infity.jpg" alt="Inclusive Eye Hospital" class="slideshow-image img-fluid w-100 h-100" style="object-fit: cover;">
+                        </div>
+                        <h5 class="card-title">Inclusive Eye Hospital</h5>
+                        <p class="text-muted small mb-3">Sylhet</p>
+                        <!-- <p class="card-text">"Linkwire transformed our customer support with their integrated chat and WhatsApp solutions. Response times improved by 300%."</p> -->
                         <div class="mb-3">
                             <i class="fas fa-star text-warning"></i>
                             <i class="fas fa-star text-warning"></i>
@@ -150,7 +162,6 @@
                             <i class="fas fa-star text-warning"></i>
                             <i class="fas fa-star text-warning"></i>
                         </div>
-                        <small class="text-muted">- Sarah Johnson, CTO</small>
                     </div>
                 </div>
             </div>
@@ -159,10 +170,12 @@
             <div class="col-lg-4 col-md-6">
                 <div class="card border-0 shadow h-100">
                     <div class="card-body text-center p-4">
-                        <img src="https://via.placeholder.com/150x80/28a745/ffffff?text=Global+Retail" alt="Global Retail Inc" class="img-fluid mb-3">
-                        <h5 class="card-title">Global Retail Inc</h5>
-                        <p class="text-muted small mb-3">E-commerce Platform</p>
-                        <p class="card-text">"The WhatsApp integration helped us connect with customers in real-time. Sales inquiries increased by 150% since implementation."</p>
+                        <div class="client-slideshow mb-3" style="height: 200px; overflow: hidden; border-radius: 8px; position: relative;">
+                            <img src="assets/bnsb.jpg" alt="Prof .M. A. Matin Memorial BNSB Base Eye Hospital" class="slideshow-image img-fluid w-100 h-100" style="object-fit: cover;">
+                        </div>
+                        <h5 class="card-title">Prof .M. A. Matin Memorial BNSB Base Eye Hospital</h5>
+                        <p class="text-muted small mb-3">-</p>
+                        <!-- <p class="card-text">"The WhatsApp integration helped us connect with customers in real-time. Sales inquiries increased by 150% since implementation."</p> -->
                         <div class="mb-3">
                             <i class="fas fa-star text-warning"></i>
                             <i class="fas fa-star text-warning"></i>
@@ -170,7 +183,6 @@
                             <i class="fas fa-star text-warning"></i>
                             <i class="fas fa-star text-warning"></i>
                         </div>
-                        <small class="text-muted">- Michael Chen, CEO</small>
                     </div>
                 </div>
             </div>
@@ -179,10 +191,12 @@
             <div class="col-lg-4 col-md-6">
                 <div class="card border-0 shadow h-100">
                     <div class="card-body text-center p-4">
-                        <img src="https://via.placeholder.com/150x80/dc3545/ffffff?text=HealthCare+Plus" alt="HealthCare Plus" class="img-fluid mb-3">
-                        <h5 class="card-title">HealthCare Plus</h5>
-                        <p class="text-muted small mb-3">Healthcare Services</p>
-                        <p class="card-text">"Linkwire's secure communication platform ensures HIPAA compliance while providing excellent patient engagement tools."</p>
+                        <div class="client-slideshow mb-3" style="height: 200px; overflow: hidden; border-radius: 8px; position: relative;">
+                            <img src="assets/dpleh.jpg" alt="Dhaka progressive lions eye hospital" class="slideshow-image img-fluid w-100 h-100" style="object-fit: cover;">
+                        </div>
+                        <h5 class="card-title">Dhaka progressive lions eye hospital</h5>
+                        <p class="text-muted small mb-3">Narsingdi</p>
+                        <!-- <p class="card-text">"Linkwire's secure communication platform ensures HIPAA compliance while providing excellent patient engagement tools."</p> -->
                         <div class="mb-3">
                             <i class="fas fa-star text-warning"></i>
                             <i class="fas fa-star text-warning"></i>
@@ -190,10 +204,114 @@
                             <i class="fas fa-star text-warning"></i>
                             <i class="fas fa-star text-warning"></i>
                         </div>
-                        <small class="text-muted">- Dr. Emily Rodriguez, Medical Director</small>
+                        <!-- <small class="text-muted">- Dr. Emily Rodriguez, Medical Director</small> -->
                     </div>
                 </div>
             </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="card border-0 shadow h-100">
+                    <div class="card-body text-center p-4">
+                        <div class="client-slideshow mb-3" style="height: 200px; overflow: hidden; border-radius: 8px; position: relative;" data-images='["assets/dristitan.jpg", "assets/dristitan1.jpg", "assets/dristitan2.jpg"]'>
+                            <img src="assets/dristitan.jpg" alt="Dristidan Eye Hospital" class="slideshow-image img-fluid w-100 h-100" style="object-fit: cover;">
+                        </div>
+                        <h5 class="card-title">Dristidan Eye Hospital</h5>
+                        <p class="text-muted small mb-3">Bagerhat</p>
+                        <!-- <p class="card-text">"Linkwire's secure communication platform ensures HIPAA compliance while providing excellent patient engagement tools."</p> -->
+                        <div class="mb-3">
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                        </div>
+                        <!-- <small class="text-muted">- Dr. Emily Rodriguez, Medical Director</small> -->
+                    </div>
+                </div>
+            </div>
+
+             <div class="col-lg-4 col-md-6">
+                <div class="card border-0 shadow h-100">
+                    <div class="card-body text-center p-4">
+                        <div class="client-slideshow mb-3" style="height: 200px; overflow: hidden; border-radius: 8px; position: relative;" data-images='["assets/mariyum1.jpg", "assets/mariyum2.jpg", "assets/mariyum.jpg"]'>
+                            <img src="assets/mariyum.jpg" alt="Marium Eye Hospital" class="slideshow-image img-fluid w-100 h-100" style="object-fit: cover;">
+                        </div>
+                        <h5 class="card-title">Marium Eye Hospital</h5>
+                        <p class="text-muted small mb-3">Ulipur</p>
+                        <!-- <p class="card-text">"Linkwire's secure communication platform ensures HIPAA compliance while providing excellent patient engagement tools."</p> -->
+                        <div class="mb-3">
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                        </div>
+                        <!-- <small class="text-muted">- Dr. Emily Rodriguez, Medical Director</small> -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="card border-0 shadow h-100">
+                    <div class="card-body text-center p-4">
+                        <div class="client-slideshow mb-3" style="height: 200px; overflow: hidden; border-radius: 8px; position: relative;">
+                            <img src="assets/community.jpg" alt="Community Eye Care Hospital" class="slideshow-image img-fluid w-100 h-100" style="object-fit: cover;">
+                        </div>
+                        <h5 class="card-title">Community Eye Care Hospital</h5>
+                        <p class="text-muted small mb-3">-</p>
+                        <!-- <p class="card-text">"Linkwire's secure communication platform ensures HIPAA compliance while providing excellent patient engagement tools."</p> -->
+                        <div class="mb-3">
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                        </div>
+                        <!-- <small class="text-muted">- Dr. Emily Rodriguez, Medical Director</small> -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="card border-0 shadow h-100">
+                    <div class="card-body text-center p-4">
+                        <div class="client-slideshow mb-3" style="height: 200px; overflow: hidden; border-radius: 8px; position: relative;">
+                            <img src="assets/Globaleyecare.jpeg" alt="Global Eye and Health Care Hospital Ltd." class="slideshow-image img-fluid w-100 h-100" style="object-fit: cover;">
+                        </div>
+                        <h5 class="card-title">Global Eye and Health Care Hospital Ltd.</h5>
+                        <p class="text-muted small mb-3">-</p>
+                        <!-- <p class="card-text">"Linkwire's secure communication platform ensures HIPAA compliance while providing excellent patient engagement tools."</p> -->
+                        <div class="mb-3">
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                        </div>
+                        <!-- <small class="text-muted">- Dr. Emily Rodriguez, Medical Director</small> -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Demo Client with Multiple Images -->
+            <!-- <div class="col-lg-4 col-md-6">
+                <div class="card border-0 shadow h-100">
+                    <div class="card-body text-center p-4">
+                        <div class="client-slideshow mb-3" style="height: 200px; overflow: hidden; border-radius: 8px; position: relative;" data-images='["assets/IMG-20251002-WA0014.jpg", "assets/IMG-20251002-WA0015.jpg", "assets/IMG-20251002-WA0016.jpg", "assets/IMG-20251002-WA0017.jpg", "assets/IMG-20251002-WA0018.jpg"]'>
+                            <img src="assets/IMG-20251002-WA0014.jpg" alt="Demo Client Gallery" class="slideshow-image img-fluid w-100 h-100" style="object-fit: cover;">
+                        </div>
+                        <h5 class="card-title">Demo Client Gallery</h5>
+                        <p class="text-muted small mb-3">Multiple Images Demo</p>
+                        <div class="mb-3">
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                            <i class="fas fa-star text-warning"></i>
+                        </div>
+                    </div>
+                </div>
+            </div> -->
         </div>
 
         <!-- Client Logos -->
@@ -259,5 +377,52 @@
 
     <!-- Bootstrap JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        // Client Slideshow Functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const slideshows = document.querySelectorAll('.client-slideshow');
+
+            slideshows.forEach(slideshow => {
+                const imagesData = slideshow.getAttribute('data-images');
+                let images = [];
+
+                if (imagesData) {
+                    try {
+                        images = JSON.parse(imagesData);
+                    } catch (e) {
+                        console.error('Invalid images data:', e);
+                    }
+                }
+
+                if (images.length > 1) {
+                    let currentIndex = 0;
+                    const imgElement = slideshow.querySelector('.slideshow-image');
+
+                    // Preload images
+                    images.forEach(src => {
+                        const img = new Image();
+                        img.src = src;
+                    });
+
+                    // Auto slideshow function
+                    function nextSlide() {
+                        currentIndex = (currentIndex + 1) % images.length;
+                        imgElement.style.opacity = '0';
+                        setTimeout(() => {
+                            imgElement.src = images[currentIndex];
+                            imgElement.style.opacity = '1';
+                        }, 300);
+                    }
+
+                    // Start slideshow
+                    setInterval(nextSlide, 3000); // Change slide every 3 seconds
+
+                    // Add smooth transition
+                    imgElement.style.transition = 'opacity 0.3s ease-in-out';
+                }
+            });
+        });
+    </script>
 </body>
 </html>
